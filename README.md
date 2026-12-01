@@ -1,7 +1,7 @@
 <img align="right" width="250" src="https://raw.githubusercontent.com/gematik/gematik.github.io/master/Gematik_Logo_Flag_With_Background.png"/> <br/>
 
   
-# your-repository-name
+# Workshop ISiK - Encounter Cologne (2026)
 
 <details>
   <summary>Table of Contents</summary>
