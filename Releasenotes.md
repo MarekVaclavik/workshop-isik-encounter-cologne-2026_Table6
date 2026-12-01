@@ -1,4 +1,4 @@
-# Release Notes your-repository-name
+# Release Notes workshop-isik-encounter-cologne-2026
 
 ## Release 0.0.1 (2026-12-1)
 
