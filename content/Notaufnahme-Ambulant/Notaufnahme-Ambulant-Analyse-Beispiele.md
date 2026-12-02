@@ -6,7 +6,7 @@ Ein Patient stürzt mit dem Fahrrad und hat starke Schmerzen am Unterarm. Er kom
 
 ## Journey als Abfolge von Ereignissen und Versorgungsschritten
 
-1. **Ereignis** – Fahrradsturz mit starken Schmerzen am Unterarm (außerklinisches Ereignis, Anlass der Inanspruchnahme, "Vordbedingung")
+1. **Ereignis** – Fahrradsturz mit starken Schmerzen am Unterarm (außerklinisches Ereignis, Anlass der Inanspruchnahme, "Vorbedingung")
 2. **Versorgungsschritt / Kontakt** – Aufnahme in der Notaufnahme
    - Kontaktebene (vorläufig): Einrichtungskontakt und/oder Abteilungskontakt Notaufnahme
 3. **Versorgungsschritt / Kontakt** – Erstuntersuchung durch die Unfallchirurgin; Verdachtsdiagnose Unterarmfraktur
