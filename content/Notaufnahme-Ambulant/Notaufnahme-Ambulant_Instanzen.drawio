@@ -4,8 +4,10 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="um_C8cglk1guffTZmSMC-12" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="um_C8cglk1guffTZmSMC-11" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="um_C8cglk1guffTZmSMC-12" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="um_C8cglk1guffTZmSMC-13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="295" y="250" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="um_C8cglk1guffTZmSMC-43" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=1 2;endArrow=none;endFill=0;startArrow=none;startFill=0;" target="um_C8cglk1guffTZmSMC-3">
           <mxGeometry relative="1" as="geometry" />
@@ -24,12 +26,6 @@
         </mxCell>
         <mxCell id="um_C8cglk1guffTZmSMC-6" parent="um_C8cglk1guffTZmSMC-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="organisation: Charité Berlin" vertex="1">
           <mxGeometry height="30" width="230" y="90" as="geometry" />
-        </mxCell>
-        <mxCell id="um_C8cglk1guffTZmSMC-14" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="um_C8cglk1guffTZmSMC-13" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="um_C8cglk1guffTZmSMC-11" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Kontakt Chirurgie" vertex="1">
-          <mxGeometry height="60" width="120" x="295" y="220" as="geometry" />
         </mxCell>
         <mxCell id="um_C8cglk1guffTZmSMC-16" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="um_C8cglk1guffTZmSMC-15" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -101,6 +97,48 @@
         </mxCell>
         <mxCell id="um_C8cglk1guffTZmSMC-40" parent="um_C8cglk1guffTZmSMC-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="organisation: Radiologie" vertex="1">
           <mxGeometry height="30" width="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-46" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Kontakt Chirurgin keine eigene Instanz&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="284" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-52" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="um_C8cglk1guffTZmSMC-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="590" />
+              <mxPoint x="155" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-47" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Diagnose - 1" vertex="1">
+          <mxGeometry height="30" width="90" x="645" y="70" as="geometry">
+            <mxRectangle height="120" width="140" x="645" y="70" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-48" parent="um_C8cglk1guffTZmSMC-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 1" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-49" parent="um_C8cglk1guffTZmSMC-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 2" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-50" parent="um_C8cglk1guffTZmSMC-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 3" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-58" edge="1" parent="1" source="um_C8cglk1guffTZmSMC-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="um_C8cglk1guffTZmSMC-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-53" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Prozedur - 1" vertex="1">
+          <mxGeometry height="30" width="90" x="495" y="630" as="geometry">
+            <mxRectangle height="120" width="140" x="470" y="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-54" parent="um_C8cglk1guffTZmSMC-53" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 1" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-55" parent="um_C8cglk1guffTZmSMC-53" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 2" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="um_C8cglk1guffTZmSMC-56" parent="um_C8cglk1guffTZmSMC-53" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 3" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
